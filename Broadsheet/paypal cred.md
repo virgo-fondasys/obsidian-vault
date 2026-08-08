@@ -1,0 +1,16 @@
+Paypal Sandbox
+---
+Client ID : AWyyjLbnAaIz1KbFxLYs3kI-ZmeJbo0t3Mm3fkU5EjUXo6FQ2omRzjLnnq087qItGwMa6DQb-z1kryWo
+Secret key : EHe_0_7vv4VLoOVl9TUXmGBNT5fjs6odXm0cZ-faTZewhsntCU_dVok5ab0NIFH5qM5fCkTXA_9YiTwq
+
+
+
+
+Chargebee (Production)
+---
+Client ID : BAAhSdiz7LDje4TRvElRd1V611BV9xVENFozHM0RcpRq5kw90J804J-AuOPtfiqWdeYFAyy_q1hfSeNnEk
+Secret key : EHb5xM0mW_QFeR_amX2XyFGINLQ9-5p0HwyMxoL9NbIppX8QDGdZqI_RA4ux0YagznNJey10Dc009ioJ
+
+
+
+awefawefawzxczxczzzcccgawer2134123

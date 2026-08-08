@@ -1,0 +1,16 @@
+author
+city-homepage
+directory_page
+event
+feature
+guide
+info-page
+light-city-homepage
+venue
+series
+subscribe-page
+suburb-guide
+things-to-do
+verticle-home
+video
+article

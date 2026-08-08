@@ -1,0 +1,4 @@
+1. After user redirect we force user scrolling to the regwall
+2. We track user regwall only when user already see the regwall, if user not see regwall we won't mark the article as second article. so if user visit other article, the article still render regwall until they see the regwall. then after that we can mark the article as second article and when user visit other article it will show paywall instead.
+3. Make the regwall as popup, then if user close the popup we will move the popup to the content so user can't see the content
+4. Let's introduce premium article, so we only show paywall to the premium article. if it's not premium article we will show the regwall.
