@@ -18,3 +18,6 @@ Option 3: lazy migration in our code (don't). On account page load, if the attri
 One timing subtlety whichever way you go: run the backfill right around the frontend deploy, not weeks later. If a user unchecks the box on the new page and the backfill runs after that, it would flip them back to subscribed against their explicit choice. Backfill sets a snapshot; the closer to deploy, the smaller that risk window.
 
 Also test the mechanics first on staging: the staging group IDs are already wired in the code, so you can run a mini Canvas against the dev workspace and confirm the group status actually flips before doing production.
+
+
+---
